@@ -1,0 +1,321 @@
+{
+  "seed_csv": "roots_all (1).csv",
+  "report": {
+    "path": "quasi_periodicity_report.txt",
+    "w1": {
+      "real": 0.713112,
+      "imag": 0.163858
+    },
+    "w2": {
+      "real": -1.276774,
+      "imag": 0.126781
+    },
+    "tau": {
+      "real": -1.66183,
+      "imag": 0.55964
+    },
+    "lattice_rms_reported": 0.25599,
+    "quasi_residual_w1": 5037.35866,
+    "quasi_residual_w2": 5845.4693
+  },
+  "origin": {
+    "real": -2.4989380980758478,
+    "imag": -0.3860424188111293
+  },
+  "counts": {
+    "seed": 25,
+    "continued": 108,
+    "total": 133,
+    "by_generation": {
+      "1": 41,
+      "2": 67
+    },
+    "seed_by_k": {
+      "-2": 5,
+      "-1": 5,
+      "0": 5,
+      "1": 5,
+      "2": 5
+    },
+    "all_by_k": {
+      "-21": 1,
+      "-15": 1,
+      "-13": 1,
+      "-12": 2,
+      "-10": 1,
+      "-9": 4,
+      "-8": 1,
+      "-7": 5,
+      "-6": 4,
+      "-5": 6,
+      "-4": 5,
+      "-3": 9,
+      "-2": 10,
+      "-1": 10,
+      "0": 9,
+      "1": 10,
+      "2": 8,
+      "3": 8,
+      "4": 9,
+      "5": 3,
+      "6": 5,
+      "7": 5,
+      "8": 5,
+      "9": 4,
+      "10": 2,
+      "11": 2,
+      "12": 1,
+      "13": 1,
+      "15": 1
+    }
+  },
+  "lattice_error": {
+    "seed_rms": 0.3124897142034256,
+    "continued_rms": 0.42886602582180683,
+    "all_rms": 0.4095225616663015
+  },
+  "sector_imbalance": {
+    "seed": [
+      {
+        "k": -2,
+        "upper": 2,
+        "lower": 3,
+        "difference": -1,
+        "normalized_difference": -0.2
+      },
+      {
+        "k": -1,
+        "upper": 2,
+        "lower": 3,
+        "difference": -1,
+        "normalized_difference": -0.2
+      },
+      {
+        "k": 0,
+        "upper": 3,
+        "lower": 2,
+        "difference": 1,
+        "normalized_difference": 0.2
+      },
+      {
+        "k": 1,
+        "upper": 3,
+        "lower": 2,
+        "difference": 1,
+        "normalized_difference": 0.2
+      },
+      {
+        "k": 2,
+        "upper": 3,
+        "lower": 2,
+        "difference": 1,
+        "normalized_difference": 0.2
+      }
+    ],
+    "all": [
+      {
+        "k": -21,
+        "upper": 0,
+        "lower": 1,
+        "difference": -1,
+        "normalized_difference": -1.0
+      },
+      {
+        "k": -15,
+        "upper": 0,
+        "lower": 1,
+        "difference": -1,
+        "normalized_difference": -1.0
+      },
+      {
+        "k": -13,
+        "upper": 1,
+        "lower": 0,
+        "difference": 1,
+        "normalized_difference": 1.0
+      },
+      {
+        "k": -12,
+        "upper": 1,
+        "lower": 1,
+        "difference": 0,
+        "normalized_difference": 0.0
+      },
+      {
+        "k": -10,
+        "upper": 1,
+        "lower": 0,
+        "difference": 1,
+        "normalized_difference": 1.0
+      },
+      {
+        "k": -9,
+        "upper": 2,
+        "lower": 2,
+        "difference": 0,
+        "normalized_difference": 0.0
+      },
+      {
+        "k": -8,
+        "upper": 0,
+        "lower": 1,
+        "difference": -1,
+        "normalized_difference": -1.0
+      },
+      {
+        "k": -7,
+        "upper": 4,
+        "lower": 1,
+        "difference": 3,
+        "normalized_difference": 0.6
+      },
+      {
+        "k": -6,
+        "upper": 4,
+        "lower": 0,
+        "difference": 4,
+        "normalized_difference": 1.0
+      },
+      {
+        "k": -5,
+        "upper": 1,
+        "lower": 5,
+        "difference": -4,
+        "normalized_difference": -0.6666666666666666
+      },
+      {
+        "k": -4,
+        "upper": 2,
+        "lower": 3,
+        "difference": -1,
+        "normalized_difference": -0.2
+      },
+      {
+        "k": -3,
+        "upper": 6,
+        "lower": 3,
+        "difference": 3,
+        "normalized_difference": 0.3333333333333333
+      },
+      {
+        "k": -2,
+        "upper": 5,
+        "lower": 5,
+        "difference": 0,
+        "normalized_difference": 0.0
+      },
+      {
+        "k": -1,
+        "upper": 4,
+        "lower": 6,
+        "difference": -2,
+        "normalized_difference": -0.2
+      },
+      {
+        "k": 0,
+        "upper": 7,
+        "lower": 2,
+        "difference": 5,
+        "normalized_difference": 0.5555555555555556
+      },
+      {
+        "k": 1,
+        "upper": 6,
+        "lower": 4,
+        "difference": 2,
+        "normalized_difference": 0.2
+      },
+      {
+        "k": 2,
+        "upper": 4,
+        "lower": 4,
+        "difference": 0,
+        "normalized_difference": 0.0
+      },
+      {
+        "k": 3,
+        "upper": 4,
+        "lower": 4,
+        "difference": 0,
+        "normalized_difference": 0.0
+      },
+      {
+        "k": 4,
+        "upper": 4,
+        "lower": 5,
+        "difference": -1,
+        "normalized_difference": -0.1111111111111111
+      },
+      {
+        "k": 5,
+        "upper": 2,
+        "lower": 1,
+        "difference": 1,
+        "normalized_difference": 0.3333333333333333
+      },
+      {
+        "k": 6,
+        "upper": 3,
+        "lower": 2,
+        "difference": 1,
+        "normalized_difference": 0.2
+      },
+      {
+        "k": 7,
+        "upper": 2,
+        "lower": 3,
+        "difference": -1,
+        "normalized_difference": -0.2
+      },
+      {
+        "k": 8,
+        "upper": 3,
+        "lower": 2,
+        "difference": 1,
+        "normalized_difference": 0.2
+      },
+      {
+        "k": 9,
+        "upper": 2,
+        "lower": 2,
+        "difference": 0,
+        "normalized_difference": 0.0
+      },
+      {
+        "k": 10,
+        "upper": 0,
+        "lower": 2,
+        "difference": -2,
+        "normalized_difference": -1.0
+      },
+      {
+        "k": 11,
+        "upper": 0,
+        "lower": 2,
+        "difference": -2,
+        "normalized_difference": -1.0
+      },
+      {
+        "k": 12,
+        "upper": 0,
+        "lower": 1,
+        "difference": -1,
+        "normalized_difference": -1.0
+      },
+      {
+        "k": 13,
+        "upper": 0,
+        "lower": 1,
+        "difference": -1,
+        "normalized_difference": -1.0
+      },
+      {
+        "k": 15,
+        "upper": 1,
+        "lower": 0,
+        "difference": 1,
+        "normalized_difference": 1.0
+      }
+    ]
+  }
+}

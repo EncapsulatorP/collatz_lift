@@ -1,0 +1,5 @@
+Option B Summary: I2^delta across perturbation families
+
+sin: sign preservation=yes, average band=0.0663, max deviation=0.1981 (eps=-0.02, r=2.84)
+cos: sign preservation=yes, average band=0.1013, max deviation=0.2051 (eps=-0.02, r=4.68)
+local: sign preservation=yes, average band=0.0218, max deviation=0.0463 (eps=+0.01, r=4.32)

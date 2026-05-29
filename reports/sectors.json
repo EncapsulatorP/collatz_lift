@@ -1,0 +1,133 @@
+{
+  "sectors": [
+    {
+      "label": "upper",
+      "start_deg": 0.0,
+      "end_deg": 180.0
+    },
+    {
+      "label": "lower",
+      "start_deg": -180.0,
+      "end_deg": 0.0
+    }
+  ],
+  "counts": [
+    {
+      "k": -2,
+      "sector": "upper",
+      "start_deg": 0.0,
+      "end_deg": 180.0,
+      "count": 2
+    },
+    {
+      "k": -2,
+      "sector": "lower",
+      "start_deg": -180.0,
+      "end_deg": 0.0,
+      "count": 3
+    },
+    {
+      "k": -1,
+      "sector": "upper",
+      "start_deg": 0.0,
+      "end_deg": 180.0,
+      "count": 2
+    },
+    {
+      "k": -1,
+      "sector": "lower",
+      "start_deg": -180.0,
+      "end_deg": 0.0,
+      "count": 3
+    },
+    {
+      "k": 0,
+      "sector": "upper",
+      "start_deg": 0.0,
+      "end_deg": 180.0,
+      "count": 3
+    },
+    {
+      "k": 0,
+      "sector": "lower",
+      "start_deg": -180.0,
+      "end_deg": 0.0,
+      "count": 2
+    },
+    {
+      "k": 1,
+      "sector": "upper",
+      "start_deg": 0.0,
+      "end_deg": 180.0,
+      "count": 3
+    },
+    {
+      "k": 1,
+      "sector": "lower",
+      "start_deg": -180.0,
+      "end_deg": 0.0,
+      "count": 2
+    },
+    {
+      "k": 2,
+      "sector": "upper",
+      "start_deg": 0.0,
+      "end_deg": 180.0,
+      "count": 3
+    },
+    {
+      "k": 2,
+      "sector": "lower",
+      "start_deg": -180.0,
+      "end_deg": 0.0,
+      "count": 2
+    }
+  ],
+  "pair_imbalance": [
+    {
+      "k": -2,
+      "sector_a": "upper",
+      "sector_b": "lower",
+      "count_a": 2,
+      "count_b": 3,
+      "difference": -1,
+      "normalized_difference": -0.2
+    },
+    {
+      "k": -1,
+      "sector_a": "upper",
+      "sector_b": "lower",
+      "count_a": 2,
+      "count_b": 3,
+      "difference": -1,
+      "normalized_difference": -0.2
+    },
+    {
+      "k": 0,
+      "sector_a": "upper",
+      "sector_b": "lower",
+      "count_a": 3,
+      "count_b": 2,
+      "difference": 1,
+      "normalized_difference": 0.2
+    },
+    {
+      "k": 1,
+      "sector_a": "upper",
+      "sector_b": "lower",
+      "count_a": 3,
+      "count_b": 2,
+      "difference": 1,
+      "normalized_difference": 0.2
+    },
+    {
+      "k": 2,
+      "sector_a": "upper",
+      "sector_b": "lower",
+      "count_a": 3,
+      "count_b": 2,
+      "difference": 1,
+      "normalized_difference": 0.2
+    }
+  ]
+}

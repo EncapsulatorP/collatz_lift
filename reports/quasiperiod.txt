@@ -1,0 +1,57 @@
+================================================================
+STAGE 1 — Zero scan  k = -4 … +4
+  Window: Re ∈ [-8, 8],  Im ∈ [-4, 4]
+================================================================
+  k=-4  →   17 roots
+  k=-3  →   17 roots
+  k=-2  →   17 roots
+  k=-1  →   17 roots
+  k=+0  →   17 roots
+  k=+1  →   17 roots
+  k=+2  →   17 roots
+  k=+3  →   17 roots
+  k=+4  →   17 roots
+
+  Total deduplicated roots: 153
+
+  CSV saved → /mnt/user-data/outputs/roots_k_wide.csv
+
+================================================================
+STAGE 2a — Lattice fit to root cloud
+================================================================
+  w1 = +0.713112 +0.163858i   |w1| = 0.73170
+  w2 = -1.276774 +0.126781i   |w2| = 1.28305
+  Lattice fit RMS (root → nearest lattice point): 0.25599
+  Im(w2)/Im(w1) = 0.773726  (τ = w2/w1 = -1.66183+0.55964i)
+  ~ Moderate lattice fit — structure present but noisy
+
+================================================================
+STAGE 2b — Quasi-periodicity test of F(c) = exp(H(c))-1
+  Testing:  F(c + wⱼ) / F(c)  =?  exp(αⱼ c + βⱼ)
+================================================================
+
+  Generator w1:
+    α  = -89.040533 -390.104574i
+    β  = +28.626420  -76.000366i
+    Residual RMS of log-ratio fit: 5037.35866
+    Probes used: 144
+    ✗ NOT quasi-periodic (residual too large)
+
+  Generator w2:
+    α  = -189.582435 -475.912602i
+    β  = +29.269040  +376.787062i
+    Residual RMS of log-ratio fit: 5845.46930
+    Probes used: 144
+    ✗ NOT quasi-periodic (residual too large)
+
+================================================================
+SUMMARY
+================================================================
+  ~ Lattice structure exists in zeros, but F is NOT
+    quasi-periodic — F is not a theta section.
+    The zero pattern may still be informative for
+    a MODIFIED function (e.g. F/theta_ref).
+
+  Lattice parameters for Bonnet pair machinery:
+    τ = w2/w1 = -1.661831+0.559639i
+    Im(τ) = 0.559639  (outside Bobenko rhombic range)

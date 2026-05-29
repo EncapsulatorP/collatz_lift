@@ -1,0 +1,155 @@
+[
+  {
+    "family": "sin",
+    "sign_preserved": true,
+    "min_sign_match_ratio": 1.0,
+    "average_band": 0.06625318671329325,
+    "max_deviation_from_unperturbed": 0.19814241486068107,
+    "eps_at_max_deviation": -0.02,
+    "r_at_max_deviation": 2.8421052631578947,
+    "per_eps": [
+      {
+        "eps": -0.02,
+        "sign_preserved": true,
+        "sign_match_ratio": 1.0,
+        "max_deviation": 0.19814241486068107,
+        "r_at_max_deviation": 2.8421052631578947,
+        "mean_abs_deviation": 0.042281345334314546
+      },
+      {
+        "eps": -0.01,
+        "sign_preserved": true,
+        "sign_match_ratio": 1.0,
+        "max_deviation": 0.05194805194805194,
+        "r_at_max_deviation": 3.9473684210526314,
+        "mean_abs_deviation": 0.024946367143734115
+      },
+      {
+        "eps": 0.0,
+        "sign_preserved": true,
+        "sign_match_ratio": 1.0,
+        "max_deviation": 0.0,
+        "r_at_max_deviation": 1.0,
+        "mean_abs_deviation": 0.0
+      },
+      {
+        "eps": 0.01,
+        "sign_preserved": true,
+        "sign_match_ratio": 1.0,
+        "max_deviation": 0.04158004158004158,
+        "r_at_max_deviation": 4.684210526315789,
+        "mean_abs_deviation": 0.007576807576807576
+      },
+      {
+        "eps": 0.02,
+        "sign_preserved": true,
+        "sign_match_ratio": 1.0,
+        "max_deviation": 0.05333333333333329,
+        "r_at_max_deviation": 3.5789473684210527,
+        "mean_abs_deviation": 0.021562920111525812
+      }
+    ]
+  },
+  {
+    "family": "cos",
+    "sign_preserved": true,
+    "min_sign_match_ratio": 1.0,
+    "average_band": 0.10126423440139565,
+    "max_deviation_from_unperturbed": 0.20512820512820512,
+    "eps_at_max_deviation": -0.02,
+    "r_at_max_deviation": 4.684210526315789,
+    "per_eps": [
+      {
+        "eps": -0.02,
+        "sign_preserved": true,
+        "sign_match_ratio": 1.0,
+        "max_deviation": 0.20512820512820512,
+        "r_at_max_deviation": 4.684210526315789,
+        "mean_abs_deviation": 0.09211898918565252
+      },
+      {
+        "eps": -0.01,
+        "sign_preserved": true,
+        "sign_match_ratio": 1.0,
+        "max_deviation": 0.15047021943573669,
+        "r_at_max_deviation": 3.9473684210526314,
+        "mean_abs_deviation": 0.06231265927356061
+      },
+      {
+        "eps": 0.0,
+        "sign_preserved": true,
+        "sign_match_ratio": 1.0,
+        "max_deviation": 0.0,
+        "r_at_max_deviation": 1.0,
+        "mean_abs_deviation": 0.0
+      },
+      {
+        "eps": 0.01,
+        "sign_preserved": true,
+        "sign_match_ratio": 1.0,
+        "max_deviation": 0.06926406926406928,
+        "r_at_max_deviation": 4.315789473684211,
+        "mean_abs_deviation": 0.022053822495324275
+      },
+      {
+        "eps": 0.02,
+        "sign_preserved": true,
+        "sign_match_ratio": 1.0,
+        "max_deviation": 0.14746543778801846,
+        "r_at_max_deviation": 4.315789473684211,
+        "mean_abs_deviation": 0.05030202844838538
+      }
+    ]
+  },
+  {
+    "family": "local",
+    "sign_preserved": true,
+    "min_sign_match_ratio": 1.0,
+    "average_band": 0.021765099915754028,
+    "max_deviation_from_unperturbed": 0.04633204633204635,
+    "eps_at_max_deviation": 0.01,
+    "r_at_max_deviation": 4.315789473684211,
+    "per_eps": [
+      {
+        "eps": -0.02,
+        "sign_preserved": true,
+        "sign_match_ratio": 1.0,
+        "max_deviation": 0.021116976938038323,
+        "r_at_max_deviation": 7.63157894736842,
+        "mean_abs_deviation": 0.002111697693803832
+      },
+      {
+        "eps": -0.01,
+        "sign_preserved": true,
+        "sign_match_ratio": 1.0,
+        "max_deviation": 0.021116976938038323,
+        "r_at_max_deviation": 7.63157894736842,
+        "mean_abs_deviation": 0.002111697693803832
+      },
+      {
+        "eps": 0.0,
+        "sign_preserved": true,
+        "sign_match_ratio": 1.0,
+        "max_deviation": 0.0,
+        "r_at_max_deviation": 1.0,
+        "mean_abs_deviation": 0.0
+      },
+      {
+        "eps": 0.01,
+        "sign_preserved": true,
+        "sign_match_ratio": 1.0,
+        "max_deviation": 0.04633204633204635,
+        "r_at_max_deviation": 4.315789473684211,
+        "mean_abs_deviation": 0.016234598803146778
+      },
+      {
+        "eps": 0.02,
+        "sign_preserved": true,
+        "sign_match_ratio": 1.0,
+        "max_deviation": 0.04040404040404044,
+        "r_at_max_deviation": 1.736842105263158,
+        "mean_abs_deviation": 0.003418803418803418
+      }
+    ]
+  }
+]
