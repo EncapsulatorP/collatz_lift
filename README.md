@@ -135,3 +135,12 @@ Zero finding uses a **three-gate acceptance** protocol to avoid false positives:
 3. **Deduplication** — minimum distance to existing roots > spatial tolerance
 
 The a = −1 case requires an additional guard: F̂(u) = −1 requires exp(Ĥ) = 0, which is analytically impossible. Numerically, the clip at Ĥ → −40 gives |F̂ − (−1)| ≈ 4 × 10⁻¹⁸, which passes a naive residual check. Gate 2b rejects candidates where |exp(Ĥ)| < exp(−35).
+
+## License
+
+Code is released under the [MIT License](LICENSE). Research notes, proofs and
+figures are released under [CC BY 4.0](LICENSE-CONTENT.md).
+
+<img src="https://raw.githubusercontent.com/EncapsulatorP/EncapsulatorP.github.io/main/assets/onionline.svg" width="420" alt="Onionline: a wireframe torus turns into an onion and then into a Klein bottle. Free the onions from the torus.">
+
+<sub>The “onionline” mark is decorative project artwork and does not modify or restrict either licence.</sub>
